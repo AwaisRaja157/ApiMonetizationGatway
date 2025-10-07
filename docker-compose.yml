@@ -1,0 +1,29 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: apimg-sql
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Pass@word1!"
+    ports:
+      - "1433:1433"
+    healthcheck:
+      test: [ "CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P $$SA_PASSWORD -Q 'SELECT 1' || exit 1" ]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  api:
+    build:
+      context: .
+      dockerfile: ApiMonetizationGateway/Dockerfile
+    container_name: apimg-api
+    environment:
+      ASPNETCORE_URLS: "http://+:8080"
+      # IMPORTANT: the SQL host is the service name "db"
+      ConnectionStrings__Sql: "Server=db,1433;Database=ApiGateway;User Id=sa;Password=Pass@word1!;TrustServerCertificate=True"
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy

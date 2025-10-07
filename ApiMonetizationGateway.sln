@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiMonetizationGateway", "ApiMonetizationGateway\ApiMonetizationGateway.csproj", "{1AA09125-3138-40A5-AEB6-DF2C1574521F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiMonetizationGateway.Tests", "ApiMonetizationGateway.Tests\ApiMonetizationGateway.Tests.csproj", "{EF7BF7FE-5A76-4D2F-8839-66BC77CE890D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1AA09125-3138-40A5-AEB6-DF2C1574521F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AA09125-3138-40A5-AEB6-DF2C1574521F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AA09125-3138-40A5-AEB6-DF2C1574521F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AA09125-3138-40A5-AEB6-DF2C1574521F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF7BF7FE-5A76-4D2F-8839-66BC77CE890D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF7BF7FE-5A76-4D2F-8839-66BC77CE890D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF7BF7FE-5A76-4D2F-8839-66BC77CE890D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF7BF7FE-5A76-4D2F-8839-66BC77CE890D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FB3AE4E1-57FB-49FB-8D67-846A138A27D7}
+	EndGlobalSection
+EndGlobal
